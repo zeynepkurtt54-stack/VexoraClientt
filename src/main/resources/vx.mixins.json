@@ -1,0 +1,2 @@
+{"required":true,"package":"vx.mixin","compatibilityLevel":"JAVA_21",
+"client":["ClientM","TitleM","LogoM","ScreenM","HudM","ItemM","BlockM"],"injectors":{"defaultRequire":1}}
